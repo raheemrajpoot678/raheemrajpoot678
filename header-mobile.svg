@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="210" viewBox="0 0 640 210" role="img" aria-labelledby="title desc">
+<title id="title">Abdul Raheem · Backend Engineer</title>
+<desc id="desc">Payments, booking systems and financial data. A diagram of three services connected to a database.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#101d30"/><stop offset="1" stop-color="#0b2531"/></linearGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.25" fill="#76b7ce" opacity=".28"/></pattern>
+  <linearGradient id="fade"><stop stop-color="#000"/><stop offset=".4" stop-color="#fff"/></linearGradient>
+  <mask id="mask"><path fill="url(#fade)" d="M290 0h350v210H290z"/></mask>
+  <linearGradient id="line"><stop stop-color="#76aeff"/><stop offset="1" stop-color="#57e7c0"/></linearGradient>
+</defs>
+<rect width="640" height="210" rx="16" fill="url(#bg)"/>
+<path d="M290 0h350v210H290z" fill="url(#dots)" mask="url(#mask)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="26" y="55" font-size="22" letter-spacing="3" font-weight="bold" fill="#6ee7c7">BACKEND ENGINEER</text>
+  <text x="23" y="113" font-size="50" font-weight="bold" letter-spacing="-2" fill="#f5f8ff">Abdul Raheem</text>
+  <text x="26" y="170" font-size="25" fill="#c2d1e5">Payments, booking systems and financial data</text>
+</g>
+<g transform="translate(-58 7) scale(.72)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <path stroke="url(#line)" stroke-width="2.5" d="M627 97h230m-181-56h46c41 0 32 56 71 56m-117 56h46c41 0 32-56 71-56"/>
+  <g stroke="#8cbcff" fill="#132e48" stroke-width="2">
+    <rect x="643" y="23" width="36" height="36" rx="10"/><rect x="643" y="135" width="36" height="36" rx="10"/><rect x="587" y="79" width="40" height="36" rx="10"/>
+  </g>
+  <g stroke="#b4d4ff" stroke-width="2.3">
+    <path d="m603 91-6 6 6 6m8-12 6 6-6 6M651 37h20v11h-20zm0 4h20M652 146h18v15h-18zm0 5h18m-14-7v4m10-4v4"/>
+  </g>
+  <circle cx="794" cy="97" r="6" fill="#65e2c4" stroke="#184554" stroke-width="3"/>
+  <g stroke="#64e6c1" stroke-width="2.5" fill="#123745">
+    <path d="M853 71v52a37 12 0 0 0 74 0V71z"/><ellipse cx="890" cy="71" rx="37" ry="12" fill="#175155"/>
+    <path d="M853 88a37 12 0 0 0 74 0M853 105a37 12 0 0 0 74 0" fill="none"/>
+  </g>
+</g>
+</svg>
