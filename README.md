@@ -1,49 +1,26 @@
-<div align="center">
-
 # Abdul Raheem
 
-### Software Engineer · Backend Focused
+I build booking, payment and financial data APIs. I’m a software engineer at Mozsai with 4+ years in SaaS and fintech. I work mainly in TypeScript and Python, with PostgreSQL and Redis.
 
-Software engineer with 4+ years building **scalable backend systems and SaaS products** with Node.js, Python and PostgreSQL, and full-stack apps with Next.js and React.
+[Portfolio](https://abdul-raheem-dev.vercel.app/) · [Engineering notes](https://abdul-raheem-dev.vercel.app/writing) · [LinkedIn](https://www.linkedin.com/in/abdul-raheem-developer) · [Email](mailto:raheemrajpoot678@gmail.com)
 
-Lahore, Pakistan (UTC+5) · Open to **remote** roles (US / UK / EU / UAE)
+## Code to explore
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdul-raheem-developer)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raheemrajpoot678@gmail.com)
+**[Halden](https://github.com/raheemrajpoot678/halden-store)** is a full-stack store built with Next.js, TypeScript, PostgreSQL and Stripe. What happens if two shoppers try to buy the last item? Start with [where checkout reserves stock](https://github.com/raheemrajpoot678/halden-store/blob/main/src/lib/checkout.ts#L72-L94), then see [how a cancelled checkout releases it](https://github.com/raheemrajpoot678/halden-store/blob/main/src/lib/checkout.ts#L39-L63).
 
-</div>
+**[Backend examples](https://github.com/raheemrajpoot678/backend-examples)** contains four experiments you can run locally with fictional data. Start with the payment example. It runs offline with Python and SQLite.
 
----
+| Walkthrough | Source |
+| --- | --- |
+| [What if a payment succeeds but the worker loses the response?](https://abdul-raheem-dev.vercel.app/writing/stripe-payment-retries) | [Python](https://github.com/raheemrajpoot678/backend-examples/blob/main/retry.py) |
+| [Can two customers book overlapping appointments?](https://abdul-raheem-dev.vercel.app/writing/postgres-double-bookings) | [PostgreSQL](https://github.com/raheemrajpoot678/backend-examples/blob/main/bookings.sql) |
+| [When does a cache hide a corrected dividend date?](https://abdul-raheem-dev.vercel.app/writing/redis-calendar-cache) | [TypeScript and Redis](https://github.com/raheemrajpoot678/backend-examples/blob/main/calendar.ts) |
+| [How do you reschedule a series without losing meeting history?](https://abdul-raheem-dev.vercel.app/writing/recurring-meeting-history) | [Python and SQLite](https://github.com/raheemrajpoot678/backend-examples/blob/main/meetings.py) |
 
-## Tech Stack
+## Selected client work
 
-| | |
-|---|---|
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) |
-| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) |
-| **Auth & Payments** | ![Stripe Connect](https://img.shields.io/badge/Stripe_Connect-635BFF?style=flat-square&logo=stripe&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-3C3C3C?style=flat-square) ![RBAC](https://img.shields.io/badge/RBAC-3C3C3C?style=flat-square) |
-| **AI** | ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white) ![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white) |
-| **Cloud & DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![Azure Functions](https://img.shields.io/badge/Azure_Functions-0062AD?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
-| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
+- **[Services marketplace](https://abdul-raheem-dev.vercel.app/projects/marketplace-payments)** · On a team supporting 400+ providers and 2,000+ customers, I work on booking conflicts, Stripe Connect payouts and payment reconciliation.
+- **[CarePilotMN](https://abdul-raheem-dev.vercel.app/projects/carepilotmn)** · As the sole developer, I built the caregiver clock-in flow, visit verification API and dashboard for reviewing timesheets.
+- **[HeyDividend](https://abdul-raheem-dev.vercel.app/projects/heydividend)** · I helped build a Redis cache for the dividend calendar. In an offline test, the first search called two data feeds. A repeat search within ten minutes called neither.
 
-## Selected Work
-
-<sub>Client projects. Source code is private; some are under NDA.</sub>
-
-| Project | What I built | Impact |
-|---|---|---|
-| **[HeyDividend](https://heydividend.com/)** · Fintech | Dividend data pipeline on Azure Functions + PostgreSQL, REST APIs | **216K+** records · **4,700+** tickers · **92** exchanges |
-| **Services marketplace** · NYC (NDA) | FastAPI backend with Stripe Connect payouts, Stripe Identity, bookings | End-to-end marketplace payments |
-| **BoostMySites** · CRM | Node.js + Supabase APIs, RBAC, automation, Zoom integration | **−40%** manual work · **+30%** task completion |
-| **CarePilotMN** · US Healthcare | Intake, caregiver matching, Medicaid billing, EVV (built to HIPAA requirements) | Access to state-funded care |
-| **Shifacom** · Healthcare | Platform for doctors, patients, pharmacies and agencies | 4 user types, one platform |
-| **GULFEstate** · Real estate, Dubai | Node.js + Prisma marketplace API with listing approvals | Buyer / seller / admin flows |
-| **AI Gateway** · AI | NestJS gateway for OpenAI and Claude, structured JSON, cost tracking | Usage billed via Stripe credits |
-
-## What I Do Best
-
-- **Backend architecture:** service design, REST APIs, background jobs, third-party integrations
-- **Data:** PostgreSQL schema design, migrations, indexing and query tuning
-- **Security:** authentication, role-based access, multi-tenant permissions
-- **Integrations:** Stripe and Stripe Connect, OpenAI and Claude APIs
-- **Full stack:** Next.js and React frontends when the product needs them
+Based in Lahore, Pakistan (UTC+5). [Open to remote roles and contracts of 20+ hours a week](https://abdul-raheem-dev.vercel.app/work-with-me).
